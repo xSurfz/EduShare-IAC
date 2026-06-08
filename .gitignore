@@ -1,0 +1,18 @@
+# Ignorar la carpeta oculta de Terraform (proveedores y binarios .exe)
+.terraform/
+
+# Ignorar archivos de estado de Terraform (contienen secretos)
+*.tfstate
+*.tfstate.*
+
+# Ignorar variables privadas
+*.tfvars
+*.tfvars.json
+
+# Ignorar llaves privadas SSH y archivos temporales de claves
+*.pem
+*.pem.txt
+nueva_clave
+
+# Archivos de log
+*.log
